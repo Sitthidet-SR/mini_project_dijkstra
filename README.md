@@ -195,6 +195,6 @@ COLORS = {
 ---
 
 **Version:** 1.0.0  
-**Last Updated:** 2024  
+**Last Updated:** 2025  
 **Python:** 3.x  
 **PyQt6:** 6.6.1
